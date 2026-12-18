@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Host a station — FlightLine</title>
+<meta name="description" content="Run an ADS-B receiver near your airport and help FlightLine cover more sky. What you need, what we receive, and how to get in touch.">
+<meta name="theme-color" content="#F6F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0F0F" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:title" content="Host a FlightLine station">
+<meta property="og:description" content="Run an ADS-B receiver near your airport and help FlightLine cover more sky.">
+<meta property="og:url" content="https://getflightline.app/feed/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/" aria-label="FlightLine home"><img src="/icon.svg" alt="" width="36" height="36"><span>FlightLine</span></a>
+  </div>
+</header>
+<hr class="hazard">
+<main class="page feed">
+  <div class="wrap">
+    <h1>Host a station</h1>
+    <p class="lede">Every plane on FlightLine&rsquo;s radar was heard by someone&rsquo;s receiver: a small antenna and a Raspberry Pi picking up the position signals aircraft broadcast on 1090&nbsp;MHz. More stations near more airports means more planes, sooner, closer to the ground.</p>
+
+    <h2><span class="sign sign-direction">What you need</span></h2>
+    <ul class="feed-list">
+      <li><strong>A Raspberry Pi</strong> (a Pi 4 or Pi 5 is plenty) with a power supply and a memory card.</li>
+      <li><strong>An ADS-B USB receiver</strong>, such as a FlightAware Pro Stick Plus, which has the 1090&nbsp;MHz filter built in.</li>
+      <li><strong>A 1090&nbsp;MHz antenna</strong>, mounted as high as you can with a clear view of the sky. A window works; a roof works better.</li>
+      <li><strong>Wi-Fi or Ethernet</strong> where the Pi lives.</li>
+    </ul>
+    <p class="note">Watch the connector: ADS-B antennas use <strong>SMA</strong>. Wi-Fi router antennas use a look-alike called RP-SMA and are tuned for 2.4&nbsp;GHz, so they won&rsquo;t pick up planes.</p>
+
+    <h2><span class="sign sign-direction">Already run one?</span></h2>
+    <p>If you feed FlightAware, Flightradar24, adsb.lol or anyone else, keep doing it. FlightLine&rsquo;s uploader is designed to run alongside them on the same Pi, sending a copy of what your station already hears. It doesn&rsquo;t change your setup or your other feeds.</p>
+
+    <h2><span class="sign sign-direction">What we receive</span></h2>
+    <ul class="feed-list">
+      <li><strong>Aircraft only:</strong> the planes your station hears, with their positions, altitudes and speeds.</li>
+      <li><strong>Your location is never shown</strong>, not in the app, not on this site, not to other spotters.</li>
+      <li><strong>Your own private key.</strong> Each station gets its own key, so you can be switched off on your own without affecting anyone else.</li>
+      <li><strong>Stop any time.</strong> Unplug the Pi or remove the uploader, and nothing more is sent.</li>
+    </ul>
+
+    <h2><span class="sign sign-direction">How to join</span></h2>
+    <p>The FlightLine uploader is still being built, so stations are joining by invitation for now. Email us with roughly where you are (a city or the nearest airport is enough) and whether you already run a receiver. We&rsquo;ll send setup steps and your station key when it&rsquo;s ready.</p>
+    <p class="feed-cta"><a class="join-cta" href="mailto:hello@getflightline.app?subject=Host%20a%20FlightLine%20station">Email hello@getflightline.app</a></p>
+  </div>
+</main>
+<hr class="hazard">
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer"><a href="/privacy/">Privacy</a><a href="/support/">Support</a><a href="mailto:hello@getflightline.app">Contact</a></nav>
+    <p class="credits">Live data: <a href="https://adsb.lol">adsb.lol</a> contributors (ODbL). Aircraft photos: <a href="https://www.planespotters.net">Planespotters.net</a> photographers.</p>
+    <div>&copy; 2026 FlightLine</div>
+  </div>
+</footer>
+</body>
+</html>

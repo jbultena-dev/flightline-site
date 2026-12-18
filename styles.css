@@ -276,7 +276,7 @@ main { flex: 1; }
 .join-box h2 { margin: 0; text-align: center; }
 .join-box h2 .sign { font-size: 1.35rem; }
 .join-lede { margin: 0.75rem 0 1.1rem; text-align: center; font-weight: 600; color: #F4F4F4; }
-.home a.join-cta {
+.home a.join-cta, .feed a.join-cta {
   display: block;
   padding: 0.95rem 1rem;
   font: 700 1.3rem/1 "Barlow Condensed", "Arial Narrow", sans-serif;
@@ -287,7 +287,7 @@ main { flex: 1; }
   color: var(--sign-black);
   background: var(--sign-yellow);
 }
-.home a.join-cta:hover { filter: brightness(1.06); }
+.home a.join-cta:hover, .feed a.join-cta:hover { filter: brightness(1.06); }
 .join-steps { margin: 1.1rem 0 0; padding-left: 1.4rem; color: #F4F4F4; }
 .join-steps li { margin: 0.35rem 0; }
 .join-steps li::marker { color: var(--sign-yellow); font-weight: 700; }
@@ -360,3 +360,11 @@ main { flex: 1; }
   .feature-list { grid-template-columns: 1fr 1fr; }
   .screen-list { grid-auto-flow: row; grid-template-columns: 1fr 1fr; overflow: visible; align-items: start; }
 }
+
+/* Host a station */
+.feed h2 { margin: 2.25rem 0 0.75rem; }
+.feed .lede { font-size: 1.1rem; }
+.feed-list { padding-left: 1.2rem; margin: 0; }
+.feed-list li { margin: 0 0 0.6rem; }
+.feed .note { border-left: 3px solid var(--sign-yellow); padding: 0.4rem 0 0.4rem 0.9rem; opacity: 0.9; }
+.feed-cta { margin-top: 1.5rem; max-width: 26rem; }
