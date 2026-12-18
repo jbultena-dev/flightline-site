@@ -263,7 +263,7 @@ main { flex: 1; }
   .radar-sweep { transform: rotate(35deg); }
 }
 
-/* Waitlist box */
+/* Beta box: one button to TestFlight */
 .join-box {
   max-width: 26rem;
   margin: 2rem auto 0;
@@ -276,59 +276,55 @@ main { flex: 1; }
 .join-box h2 { margin: 0; text-align: center; }
 .join-box h2 .sign { font-size: 1.35rem; }
 .join-lede { margin: 0.75rem 0 1.1rem; text-align: center; font-weight: 600; color: #F4F4F4; }
-.join-form label {
+.home a.join-cta {
   display: block;
-  margin: 0.85rem 0 0.35rem;
-  font: 700 1rem/1.2 "Barlow Condensed", "Arial Narrow", sans-serif;
+  padding: 0.95rem 1rem;
+  font: 700 1.3rem/1 "Barlow Condensed", "Arial Narrow", sans-serif;
   letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  color: var(--sign-black);
+  background: var(--sign-yellow);
+}
+.home a.join-cta:hover { filter: brightness(1.06); }
+.join-steps { margin: 1.1rem 0 0; padding-left: 1.4rem; color: #F4F4F4; }
+.join-steps li { margin: 0.35rem 0; }
+.join-steps li::marker { color: var(--sign-yellow); font-weight: 700; }
+.join-fine { margin: 1rem 0 0; font-size: 0.85rem; color: #B5B2AA; text-align: center; }
+
+/* What you can do */
+.features, .feeders { padding: 2.5rem 0 0; }
+.features h2, .feeders h2 { margin: 0 0 1.25rem; text-align: center; }
+.features h2 .sign, .feeders h2 .sign { font-size: 1.35rem; }
+.feature-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+.feature-list li {
+  padding: 1rem 1.1rem;
+  background: #141414;
+  border: 1px solid rgba(245, 196, 0, 0.35);
+}
+.feature-list h3 {
+  margin: 0 0 0.35rem;
+  font: 700 1.3rem/1.1 "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--sign-yellow);
 }
-.join-form .optional { color: #B5B2AA; text-transform: none; letter-spacing: 0; font-weight: 600; }
-.join-form input[type="email"], .join-form input[type="text"] {
-  width: 100%;
-  padding: 0.8rem 0.85rem;
-  font: inherit;
-  font-size: 1.0625rem;   /* 17px+ keeps iOS from zooming in */
-  color: #FFFFFF;
-  background: #161616;
-  border: 1px solid rgba(245, 196, 0, 0.55);
-  border-radius: 0;
-}
-.join-form input::placeholder { color: #8C887F; }
-.join-form input:focus { outline: 3px solid var(--sign-yellow); outline-offset: 1px; border-color: var(--sign-yellow); }
-.join-form button {
-  width: 100%;
-  margin-top: 1.25rem;
-  padding: 0.85rem 1rem;
-  font: 700 1.25rem/1 "Barlow Condensed", "Arial Narrow", sans-serif;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--sign-black);
-  background: var(--sign-yellow);
-  border: 0;
-  cursor: pointer;
-}
-.join-form button:hover { filter: brightness(1.06); }
-.join-form button:disabled { opacity: 0.6; cursor: progress; }
-.join-form.is-done label, .join-form.is-done input, .join-form.is-done button { display: none; }
-.join-status { min-height: 1.5em; margin: 0.85rem 0 0; font-weight: 600; text-align: center; }
-.join-status.is-ok { color: var(--sign-yellow); }
-.join-status.is-error { color: #FF9B7A; }
-.join-form.is-done .join-status { font: 700 1.6rem/1.2 "Barlow Condensed", "Arial Narrow", sans-serif; margin: 0.5rem 0; }
-.join-fine { margin: 1rem 0 0; font-size: 0.85rem; color: #B5B2AA; text-align: center; }
-
-/* The bot trap stays out of sight and out of reach. */
-.trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.feature-list p { margin: 0; color: #DCD9D2; }
+.feeders { padding-bottom: 3rem; }
+.feeders p { margin: 0 auto; max-width: 34rem; color: #DCD9D2; text-align: center; }
+.credits { margin: 0.5rem 0; font-size: 0.85rem; }
+.home .credits a { color: #F4F4F4; font-weight: 400; }
 
 @media (min-width: 40rem) {
   .hero { padding: 3.5rem 0 5rem; }
   .hero-icon { width: 7rem; height: 7rem; }
   .join-box { padding: 1.75rem 1.75rem 1.5rem; }
+  .feature-list { grid-template-columns: 1fr 1fr; }
 }
-
-/* Beta request confirmation page (/waitlist/decide/). */
-.decide-details { display: grid; grid-template-columns: auto 1fr; gap: 0.4rem 1rem; margin: 0 0 1.25rem; }
-.decide-details dt { font-weight: 700; color: #8C887F; }
-.decide-details dd { margin: 0; overflow-wrap: anywhere; }
-.decide-form button { width: 100%; }

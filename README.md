@@ -6,8 +6,7 @@ Plain HTML and CSS, no build step. Edit the files and push to `main`; Pages rede
 
 | Path | Page |
 |---|---|
-| `index.html` | Landing page with the beta waitlist form |
-| `join.js` | Sends the waitlist form without leaving the page (the form also works without JavaScript) |
+| `index.html` | Landing page: TestFlight beta button, features, feeder call-out |
 | `privacy/index.html` | Privacy policy |
 | `support/index.html` | Support contact |
 | `404.html` | Not-found page |
@@ -15,6 +14,4 @@ Plain HTML and CSS, no build step. Edit the files and push to `main`; Pages rede
 
 Barlow Condensed is self-hosted in `fonts/` under the SIL Open Font License (`fonts/OFL.txt`).
 
-The waitlist form posts to the `join-waitlist` Supabase Edge Function (FlightLine repo,
-`supabase/functions/join-waitlist`). It must be deployed (with `--no-verify-jwt`) and its
-migration pushed before the form works.
+The beta is joined through the public TestFlight link on the landing page; the site collects no data.

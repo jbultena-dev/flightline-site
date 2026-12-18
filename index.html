@@ -4,16 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FlightLine — The plane-spotting app and community</title>
-<meta name="description" content="FlightLine: the plane-spotting app and community. Join the invite-only beta for plane spotters.">
+<meta name="description" content="FlightLine is the plane-spotting app for iPhone: see live traffic around the airport, collect real liveries as trading cards, and climb the spotter leaderboard. Join the free beta on TestFlight.">
 <meta name="theme-color" content="#0B0B0B">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
-<meta property="og:title" content="FlightLine">
-<meta property="og:description" content="The plane-spotting app and community. Join the invite-only beta.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FlightLine — The plane-spotting app and community">
+<meta property="og:description" content="See live traffic around the airport, collect real liveries as trading cards, and climb the spotter leaderboard. Free beta for iPhone.">
 <meta property="og:url" content="https://getflightline.app/">
-<script src="/join.js" defer></script>
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FlightLine — The plane-spotting app and community">
+<meta name="twitter:description" content="See live traffic around the airport, collect real liveries as trading cards, and climb the spotter leaderboard. Free beta for iPhone.">
 </head>
 <body class="home">
 <header class="site-header">
@@ -38,30 +41,54 @@
 
       <div class="join-box" id="join">
         <h2><span class="sign sign-location">Join the beta</span></h2>
-        <p class="join-lede">Invite-only for plane spotters.</p>
-
-        <form class="join-form" action="https://srpjvponziksyfwjsfgt.supabase.co/functions/v1/join-waitlist" method="post" novalidate>
-          <label for="join-email">Email</label>
-          <input id="join-email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
-
-          <label for="join-airport">Home airport <span class="optional">(optional)</span></label>
-          <input id="join-airport" name="home_airport" type="text" autocomplete="off" autocapitalize="characters" maxlength="60" placeholder="e.g. LAX">
-
-          <label for="join-spots">What do you spot? <span class="optional">(optional)</span></label>
-          <input id="join-spots" name="spots" type="text" autocomplete="off" maxlength="120" placeholder="e.g. heavies at LAX, special liveries">
-
-          <!-- Leave empty: a trap for bots. Hidden from people and screen readers. -->
-          <div class="trap" aria-hidden="true">
-            <label for="join-website">Website</label>
-            <input id="join-website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </div>
-          <input type="hidden" name="started_at" value="">
-
-          <button type="submit">Request an invite</button>
-          <p class="join-status" role="status" aria-live="polite"></p>
-        </form>
-        <p class="join-fine">We&rsquo;ll only use your email to send your beta invite, from <a href="mailto:hello@getflightline.app">hello@getflightline.app</a>. <a href="/privacy/#waitlist">Privacy</a></p>
+        <p class="join-lede">Free on TestFlight for iPhone.</p>
+        <a class="join-cta" href="https://testflight.apple.com/join/EchMBP3e">Get FlightLine on TestFlight</a>
+        <ol class="join-steps">
+          <li>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> from the App Store.</li>
+          <li>Open this page on your iPhone and tap the button above.</li>
+          <li>Tap <strong>Install</strong>. You&rsquo;re in.</li>
+        </ol>
+        <p class="join-fine">iPhone only for now (iOS 26 or later). Questions: <a href="mailto:hello@getflightline.app">hello@getflightline.app</a></p>
       </div>
+    </div>
+  </section>
+
+  <section class="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <h2 id="features-title"><span class="sign sign-location">What you can do</span></h2>
+      <ul class="feature-list">
+        <li>
+          <h3>See everything in the sky</h3>
+          <p>Airliners, cargo, small planes, helicopters and military traffic around the airport, live, with filters for just what you want to see.</p>
+        </li>
+        <li>
+          <h3>Collect real liveries</h3>
+          <p>Every plane you log becomes a trading card, rated Common to Legendary, with retro and special-paint sets to complete.</p>
+        </li>
+        <li>
+          <h3>Verified sightings</h3>
+          <p>Photo cards earn points only when the tail matches a plane FlightLine saw at that airport, so the leaderboard means something.</p>
+        </li>
+        <li>
+          <h3>Spot from anywhere</h3>
+          <p>Start a session at the fence, at home or at work, and follow it on your Lock Screen.</p>
+        </li>
+        <li>
+          <h3>Your DSLR shots count</h3>
+          <p>Import photos from your camera roll and turn them into cards.</p>
+        </li>
+        <li>
+          <h3>Badges and Spotter Cards</h3>
+          <p>Earn badges, climb the leaderboard and share your own Spotter Card.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="feeders" aria-labelledby="feeders-title">
+    <div class="wrap">
+      <h2 id="feeders-title"><span class="sign sign-direction">Help us cover more sky</span></h2>
+      <p>FlightLine&rsquo;s live traffic comes from ADS-B receivers: a small antenna and a Raspberry Pi that pick up the signals planes broadcast. Already run one, or want to set one up near your airport? Email <a href="mailto:hello@getflightline.app">hello@getflightline.app</a>. Your station&rsquo;s location is never shown.</p>
     </div>
   </section>
 </main>
@@ -69,6 +96,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <nav aria-label="Footer"><a href="/privacy/">Privacy</a><a href="/support/">Support</a><a href="mailto:hello@getflightline.app">Contact</a></nav>
+    <p class="credits">Live data: <a href="https://adsb.lol">adsb.lol</a> contributors (ODbL). Aircraft photos: <a href="https://www.planespotters.net">Planespotters.net</a> photographers.</p>
     <div>&copy; 2026 FlightLine</div>
   </div>
 </footer>
