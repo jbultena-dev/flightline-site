@@ -368,3 +368,12 @@ main { flex: 1; }
 .feed-list li { margin: 0 0 0.6rem; }
 .feed .note { border-left: 3px solid var(--sign-yellow); padding: 0.4rem 0 0.4rem 0.9rem; opacity: 0.9; }
 .feed-cta { margin-top: 1.5rem; max-width: 26rem; }
+.builds { display: grid; gap: 1rem; margin: 1rem 0; }
+@media (min-width: 40rem) { .builds { grid-template-columns: 1fr 1fr; } }
+.build { border: 1px solid rgba(245, 196, 0, 0.45); padding: 1rem 1.1rem; }
+.build h3 { margin: 0 0 0.35rem; font: 700 1.35rem/1.1 "Barlow Condensed", "Arial Narrow", sans-serif; text-transform: uppercase; letter-spacing: 0.03em; display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
+.build-price { color: #8A6500; }
+@media (prefers-color-scheme: dark) { .build-price { color: var(--sign-yellow); } }
+.build-note { margin: 0 0 0.75rem; opacity: 0.85; }
+.build .feed-list li { margin-bottom: 0.5rem; }
+ol.feed-list { padding-left: 1.4rem; }

@@ -27,14 +27,39 @@
     <h1>Host a station</h1>
     <p class="lede">Every plane on FlightLine&rsquo;s radar was heard by someone&rsquo;s receiver: a small antenna and a Raspberry Pi picking up the position signals aircraft broadcast on 1090&nbsp;MHz. More stations near more airports means more planes, sooner, closer to the ground.</p>
 
-    <h2><span class="sign sign-direction">What you need</span></h2>
-    <ul class="feed-list">
-      <li><strong>A Raspberry Pi</strong> (a Pi 4 or Pi 5 is plenty) with a power supply and a memory card.</li>
-      <li><strong>An ADS-B USB receiver</strong>, such as a FlightAware Pro Stick Plus, which has the 1090&nbsp;MHz filter built in.</li>
-      <li><strong>A 1090&nbsp;MHz antenna</strong>, mounted as high as you can with a clear view of the sky. A window works; a roof works better.</li>
-      <li><strong>Wi-Fi or Ethernet</strong> where the Pi lives.</li>
-    </ul>
-    <p class="note">Watch the connector: ADS-B antennas use <strong>SMA</strong>. Wi-Fi router antennas use a look-alike called RP-SMA and are tuned for 2.4&nbsp;GHz, so they won&rsquo;t pick up planes.</p>
+    <h2><span class="sign sign-direction">Pick a build</span></h2>
+    <p>Every station has the same three parts: a small computer, a USB radio tuned to 1090&nbsp;MHz, and an antenna. The radio and antenna decide how far you can hear; the computer barely matters.</p>
+
+    <div class="builds">
+      <section class="build">
+        <h3>Best range <span class="build-price">about $310</span></h3>
+        <p class="build-note">What one of our first stations runs. Mounted outside, it hears planes 150+ miles away.</p>
+        <ul class="feed-list">
+          <li><a href="https://www.amazon.com/dp/B07TZG3KMQ">AirNav RadarBox outdoor 1090&nbsp;MHz antenna + FlightStick bundle</a> (filtered, amplified radio and a weatherproof antenna, about $100)</li>
+          <li><a href="https://www.amazon.com/s?k=CanaKit+Raspberry+Pi+5+Starter+Kit+PRO">CanaKit Raspberry Pi 5 Starter Kit PRO</a> (the 4&nbsp;GB version is plenty, about $210; case, power supply and memory card included)</li>
+          <li>A pole or bracket to mount the antenna high, with open sky</li>
+        </ul>
+      </section>
+      <section class="build">
+        <h3>Budget <span class="build-price">about $120</span></h3>
+        <p class="build-note">A great start indoors or in a window. Upgrade the antenna later for more range.</p>
+        <ul class="feed-list">
+          <li><a href="https://www.amazon.com/s?k=Raspberry+Pi+4+2GB+starter+kit">Raspberry Pi 4 (2&nbsp;GB) kit</a> with an official USB-C power supply and a case</li>
+          <li><a href="https://flightaware.com/adsb/prostick/">FlightAware Pro Stick Plus</a> (radio with a built-in 1090&nbsp;MHz filter and amplifier, about $30)</li>
+          <li><a href="https://www.amazon.com/dp/B082SH4GFH">Bingfu 978/1090&nbsp;MHz magnetic-base antenna</a> (about $10)</li>
+          <li><a href="https://www.amazon.com/s?k=SanDisk+High+Endurance+64GB+microSD">64&nbsp;GB high-endurance microSD card</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="note">Watch the connector: ADS-B antennas use <strong>SMA</strong>. Wi-Fi router antennas use a look-alike called RP-SMA and are tuned for 2.4&nbsp;GHz, so they won&rsquo;t pick up planes. Prices are approximate as of December 2026.</p>
+
+    <h2><span class="sign sign-direction">Set it up</span></h2>
+    <ol class="feed-list">
+      <li>Write the free adsb.im feeder image to the memory card with <a href="https://www.raspberrypi.com/software">Raspberry Pi Imager</a> (it&rsquo;s listed under special-purpose OS), or <a href="https://adsb.im/download">download it from adsb.im</a>.</li>
+      <li>Plug the antenna into the radio, the radio into the Pi, then power it up and wait a few minutes.</li>
+      <li>Open <strong>adsb-feeder.local</strong> in a browser, enter your antenna&rsquo;s location, and choose who to feed. Please include adsb.lol.</li>
+    </ol>
+    <p>Step-by-step help: the <a href="https://adsb.im/howto">adsb.im quick start guide</a> and its <a href="https://adsb.im/supported">supported hardware list</a>.</p>
 
     <h2><span class="sign sign-direction">Already run one?</span></h2>
     <p>If you feed FlightAware, Flightradar24, adsb.lol or anyone else, keep doing it. FlightLine&rsquo;s uploader is designed to run alongside them on the same Pi, sending a copy of what your station already hears. It doesn&rsquo;t change your setup or your other feeds.</p>
