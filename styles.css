@@ -372,7 +372,8 @@ main { flex: 1; }
 @media (min-width: 40rem) { .builds { grid-template-columns: 1fr 1fr; } }
 .build { border: 1px solid rgba(245, 196, 0, 0.45); padding: 1rem 1.1rem; }
 .build h3 { margin: 0 0 0.35rem; font: 700 1.35rem/1.1 "Barlow Condensed", "Arial Narrow", sans-serif; text-transform: uppercase; letter-spacing: 0.03em; display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
-.build-price { color: var(--sign-yellow); }
+.build-price { color: #8A6500; }
+@media (prefers-color-scheme: dark) { .build-price { color: var(--sign-yellow); } }
 .build-note { margin: 0 0 0.75rem; opacity: 0.85; }
 .build .feed-list li { margin-bottom: 0.5rem; }
 ol.feed-list { padding-left: 1.4rem; }
